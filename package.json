@@ -1,0 +1,31 @@
+{
+  "name": "uu-translate-core",
+  "version": "0.1.0",
+  "description": "Translate Han spans in mixed-language messages and check the integrity of translated text.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "examples",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/offline.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhouyouwkybf/uu-translate-core.git"
+  }
+}
